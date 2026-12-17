@@ -1,0 +1,7 @@
+{
+  "name": "Homebrew",
+  "description": "Search, install and upgrade Homebrew formulae and casks",
+  "keyword": "brew",
+  "icon": "🍺",
+  "command": "osascript -l JavaScript brew.js"
+}
